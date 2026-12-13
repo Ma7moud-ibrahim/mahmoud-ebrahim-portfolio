@@ -1,162 +1,197 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio - Mahmoud Ebrahim</title>
-  <meta name="description" content="Portfolio Mahmoud Ebrahim..">
-  <meta name="Keywords" content="Kotlin ,Flutter ,Css ,Java ,Python ,Dart ,Css ,Html">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="icon" href="icon/artificialintelligence2.ico">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahmoud Abo Shousha — Flutter developer</title>
+<link rel="stylesheet" href="fonts/local.css">
+<link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-  <section class="home">
+
+<div class="bar">
+  <div class="wrap bar-in">
+    <a class="who" href="#top"><span class="pip"></span>Mahmoud Abo Shousha</a>
     <nav>
-      <h2>Software<span>Engineer</span></h2>
-      <ul id="actions">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About Me</a></li>
-        <li><a href="#projects">projects</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#contact">Contact Me</a></li>
-      </ul>
-       <a href="tel:+01090223081"  target="_blank" class="btn" >Phone: +01090223081</a>
-
-       <button id="menu">
-        <span></span>
-        <span></span>
-        <span></span>
-       </button>
+      <a href="#work">Work</a>
+      <a href="#stack">Stack</a>
+      <a href="#about">About</a>
+      <a class="cta" href="mailto:mahmoud.ibrahim.20k@gmail.com">Get in touch</a>
     </nav>
-    <div class="content">
-      <div class="container-texts">
-        <h4>Hello, My name is </h4>
-        <h1>Mahmoud <span>Ebrahim</span></h1>
-        <h3>I'm <span>Android Kotlin</span> Developer.</h3>
-        <a href="https://flowcv.com/resume/gi38gmgsse" target="_blank" class="btn">Open CV</a>
-        <div class="social">
-          <a href="https://github.com/Ma7moud-ibrahim" target="_parent"><img src="image/github_git.png" alt=""></a>
-          <a href="https://www.linkedin.com/in/mahmoud-ebrahim-aboshusha/" target="_blank"><img src="image/linkedin_icon.png" alt=""></a>
-          <a href="https://mail.google.com/mail/u/0/#inbox" target="_blank"><img src="image/gmail_new_logo_icon.png" alt=""></a>
+  </div>
+</div>
+
+<main id="top">
+  <section class="wrap hero">
+    <span class="kick"><b>Flutter developer</b> · El-Mahalla El-Kubra, Egypt</span>
+    <h1>I build mobile apps in Flutter.</h1>
+    <p class="lead">Dart and Flutter for the product, Bloc and clean architecture for the code, Firebase and REST for the data. Seven apps in the repos, from e-book discovery to a full store flow.</p>
+    <div class="cta">
+      <a class="btn solid" href="https://github.com/Ma7moud-ibrahim" target="_blank" rel="noopener">GitHub <span class="arw">↗</span></a>
+      <a class="btn" href="https://flowcv.com/resume/gi38gmgsse" target="_blank" rel="noopener">Résumé <span class="arw">↗</span></a>
+      <a class="btn" href="tel:+201090223081">+20 109 022 3081</a>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="rail">
+      <div class="rail-head">
+        <span class="t"><b>Bookly</b> — e-book discovery on the Google Books API</span>
+        <span class="l">Screens from the app</span>
+      </div>
+      <div class="rail-phones">
+        <div class="ph dim"><img src="assets/bookly_01_splash.jpg" alt="Bookly splash screen"></div>
+        <div class="ph"><img src="assets/bookly_03_home.jpg" alt="Bookly home screen"></div>
+        <div class="ph"><img src="assets/bookly_05_details.jpg" alt="Bookly book details"></div>
+        <div class="ph dim"><img src="assets/bookly_08_search_results.jpg" alt="Bookly search results"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="work">
+    <div class="head">
+      <h2>Work</h2>
+      <p>Seven projects</p>
+    </div>
+
+    <div class="grid">
+      <article class="card wide">
+        <div>
+          <span class="tag">01 — Reading</span>
+          <h3>Bookly</h3>
+          <p>A reading app on the Google Books API: featured carousel, newest free-books list, detail pages with similar titles, and live search. Cubits for state, dio with dartz for typed error handling, get_it and go_router underneath.</p>
+          <div class="chips"><span>Flutter</span><span>MVVM</span><span>Bloc</span><span>dio</span><span>dartz</span><span>get_it</span></div>
+          <a class="link" href="https://github.com/Ma7moud-ibrahim/bookly_app" target="_blank" rel="noopener">github.com/Ma7moud-ibrahim/bookly_app <span>↗</span></a>
+        </div>
+        <div class="shot three">
+          <div class="ph"><img src="assets/bookly_03_home.jpg" alt="Bookly home screen"></div>
+          <div class="ph"><img src="assets/bookly_05_details.jpg" alt="Bookly book details"></div>
+          <div class="ph"><img src="assets/bookly_08_search_results.jpg" alt="Bookly search results"></div>
+        </div>
+      </article>
+
+      <article class="card wide">
+        <div>
+          <span class="tag">02 — Commerce</span>
+          <h3>Store App</h3>
+          <p>Phone sign-in with OTP, a Firestore-backed profile, products from a REST API, categories, search, product details, and a cart that holds. Also lets a seller add and update products.</p>
+          <div class="chips"><span>Flutter</span><span>Firebase Auth</span><span>Cloud Firestore</span><span>REST</span></div>
+          <a class="link" href="https://github.com/Ma7moud-ibrahim/store_app" target="_blank" rel="noopener">github.com/Ma7moud-ibrahim/store_app <span>↗</span></a>
+        </div>
+        <div class="shot three">
+          <div class="ph"><img src="assets/store_product_details.jpg" alt="Store App product grid"></div>
+          <div class="ph"><img src="assets/store_profile.jpg" alt="Store App cart"></div>
+          <div class="ph"><img src="assets/store_password.jpg" alt="Store App password screen"></div>
+        </div>
+      </article>
+
+      <article class="card compact">
+        <div class="mono"></div>
+        <span class="tag">03 — Local storage</span>
+        <h3>Notes App</h3>
+        <p>Offline notes kept in Hive: create, edit and delete, colour-coded cards, formatted dates, and a dark UI driven by Cubits.</p>
+        <div class="chips"><span>Flutter</span><span>Hive</span><span>Bloc</span></div>
+      </article>
+
+      <article class="card compact">
+        <div class="mono"></div>
+        <span class="tag">04 — APIs</span>
+        <h3>News Cloud</h3>
+        <p>Top US headlines by category from NewsAPI, a horizontal category rail, and AVIF article images with dio.</p>
+        <div class="chips"><span>Flutter</span><span>dio</span><span>NewsAPI</span></div>
+      </article>
+
+      <article class="card compact">
+        <div class="mono"></div>
+        <span class="tag">05 — Realtime</span>
+        <h3>Scholar Chat</h3>
+        <p>A shared chat room on Cloud Firestore with email and password auth, real-time messages and separate bubbles for each side.</p>
+        <div class="chips"><span>Flutter</span><span>Firebase Auth</span><span>Firestore</span></div>
+      </article>
+
+      <article class="card compact">
+        <div class="mono"></div>
+        <span class="tag">06 — Learning</span>
+        <h3>Toku</h3>
+        <p>Japanese vocabulary practice with audio pronunciation, grouped into numbers, family members, colours and phrases.</p>
+        <div class="chips"><span>Flutter</span><span>audioplayers</span></div>
+      </article>
+
+      <article class="card compact">
+        <div class="mono"></div>
+        <span class="tag">07 — In progress</span>
+        <h3>Expense Tracker</h3>
+        <p>An expense tracker being built on an MVVM, clean-architecture skeleton, feature by feature.</p>
+        <div class="chips"><span>Flutter</span><span>MVVM</span><span>Clean architecture</span></div>
+      </article>
+
+      <a class="card compact" href="https://github.com/Ma7moud-ibrahim" target="_blank" rel="noopener" style="justify-content:center">
+        <span class="tag">Everything else</span>
+        <h3 style="margin-bottom:6px">All repositories</h3>
+        <p style="margin-bottom:0">Every project on GitHub, including the Kotlin and Java coursework behind the Flutter work.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="wrap" id="stack">
+    <div class="head">
+      <h2>Stack</h2>
+      <p>What I work in</p>
+    </div>
+    <div class="stack">
+      <div><small>Language</small>Dart</div>
+      <div><small>Framework</small>Flutter</div>
+      <div><small>State</small>Bloc / Cubit</div>
+      <div><small>Architecture</small>MVVM, clean architecture</div>
+      <div><small>Routing</small>go_router</div>
+      <div><small>Injection</small>get_it</div>
+      <div><small>Network</small>Dio, REST APIs</div>
+      <div><small>Local</small>Hive</div>
+      <div><small>Backend</small>Firebase Auth, Cloud Firestore</div>
+      <div><small>Android</small>Kotlin, Java</div>
+      <div><small>Compose</small>Jetpack Compose</div>
+      <div><small>Tools</small>Git</div>
+    </div>
+  </section>
+
+  <section class="wrap" id="about">
+    <div class="head">
+      <h2>About</h2>
+      <p>Education &amp; certifications</p>
+    </div>
+    <div class="creds">
+      <div>
+        <h4>Education</h4>
+        <div class="degree">
+          <p class="t">BSc Information Technology</p>
+          <p class="s">Faculty of Industrial and Energy Technology, Delta Technological University — 2025</p>
+          <p class="h">Excellent with honors</p>
         </div>
       </div>
-      <div class="container-images">
-        <img src="image/octagon-shape.png" alt="" class="shape">
-        <img src="image/myPhotoProfile.png" alt="" class="pic">
+      <div>
+        <h4>Certifications</h4>
+        <div class="row"><span class="l">Mobile Application Development — DEPI</span><span class="r">159 hours</span></div>
+        <div class="row"><span class="l">Artificial Intelligence — Huawei</span><span class="r">50 hours</span></div>
+        <div class="row"><span class="l">Cybersecurity Essentials — Cisco</span><span class="r"></span></div>
+        <div class="row"><span class="l">Project Management — AmCham</span><span class="r">35 hours</span></div>
+        <div class="row"><span class="l">English — Harvard Business Center</span><span class="r">108 hours</span></div>
       </div>
     </div>
   </section>
 
-  <section id="about" class="about">
-    <div class="container-images">
-      <img src="image/Developer activity-bro.png" alt="">
+  <footer class="wrap foot">
+    <p class="big">Mahmoud Abo Shousha</p>
+    <div class="row2">
+      <a class="btn" href="mailto:mahmoud.ibrahim.20k@gmail.com">mahmoud.ibrahim.20k@gmail.com</a>
+      <a class="btn" href="https://github.com/Ma7moud-ibrahim" target="_blank" rel="noopener">GitHub <span class="arw">↗</span></a>
+      <a class="btn" href="https://codeforces.com/profile/7oda_hima" target="_blank" rel="noopener">Codeforces <span class="arw">↗</span></a>
+      <a class="btn" href="https://flowcv.com/resume/gi38gmgsse" target="_blank" rel="noopener">Résumé <span class="arw">↗</span></a>
     </div>
-    <div class="container-texts">
-      <h1>About <span>Me</span></h1>
-      <h5><span>Android Kotlin</span> Developer</h5>
-      <p>
-        I am an IT specialist. I have experience in designing and developing applications using Kotlin, along with proficiency in using Firebase, APIs,  
-        and clean architecture pattern. Additionally, I also have knowledge in Flutter, Networking, AI, and Cybersecurity.
-      </p>
-    </div>
-  </section>
-
-  
-
-  <section id="skills" class="skills">
-    <div class="container-skills">
-      <h1><span>My </span>Skills</h1>
-      <div class="content-skills">
-        <div class="skill"><img src="image/file_type_kotlin_icon.png" alt=""></div>
-        <div class="skill"><img src="image/android-robot.png" alt=""></div>
-        <div class="skill"><img src="image/api_icon.png" alt=""></div>
-        <div class="skill"><img src="image/data-lock_icon.png" alt=""></div>
-        <div class="skill"><img src="image/file_type_css_icon.png" alt=""></div>
-        <div class="skill"><img src="image/file_type_flutter_icon.png" alt=""></div>
-        <div class="skill"><img src="image/file_type_html_icon.png" alt=""></div>
-        <div class="skill"><img src="image/java_original_wordmark_logo.png" alt=""></div>
-        <div class="skill"><img src="image/python.png" alt=""></div>
-        <div class="skill"><img src="image/github_git.png" alt=""></div>
-        <div class="skill"><img src="image/git_original_wordmark.png" alt=""></div>
-      </div>
-    </div>
-    <div class="container-images">
-      <img src="image/Team work-cuate.png" alt="">
-    </div>
-  </section>
-
-  <section id="projects" class="projects">
-    <h1 class="text-center"><span>My</span> projects</h1>
-    <div class="box">
-      <div class="card">
-        <i class="fa-solid fa-mobile-screen-button"></i>
-        <h5>Clincs App</h5>
-        <div class="par">
-          <p>
-            Solve the problem if you have an urgent situation and you need a clinic near you, this will take you to the nearest clinic.
-            In this App I used Java Xml and Loacl Storage,Duration 6 Months
-            <a href="https://github.com/Ma7moud-ibrahim/ClinicsApp">Link App</a>
-          </p>
-        </div>
-      </div>
-      <div class="card">
-        <i class="fa-solid fa-mobile-screen-button"></i>
-        <h5>Gyms Around</h5>
-        <div class="par">
-          <p>
-            Solve the problem if you are new to the area and place you are in and want to know the gym near you and you can 
-            go easily and also it shows you whether it is open or not.
-           In this App I Used Jeatback Cmpose , viewModel , Loacl Datbase, Api.
-           <a href="https://github.com/Ma7moud-ibrahim/GymsAroundApp">Link App</a>
-
-          </p>
-        </div>
-      </div>
-      <div class="card">
-        <i class="fa-solid fa-mobile-screen-button"></i>
-        <h5>Other Projects </h5>
-        <div class="par">
-          <p>
-            If you go to this link, you will find other projects besides these.
-            <a href="https://github.com/Ma7moud-ibrahim">Link Apps</a>
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <section id="contact" class="contact">
-    <h1>Contact Me</h1>
-    <div class="contact-container">
-      <div class="contact-info">
-        <p>Email: <a href="mailto:ahmed.01090223081@gmail.com">Mahmoud Ebrahim</a></p>
-        <p>Phone: <a href="tel:+01090223081">+01090223081</a></p>
-        <p>Address: Eslam Mosq, Elmahla ElKopra</p>
-      </div>
-      <div class="contact-form">
-        <input type="text" placeholder="Your Name">
-        <input type="email" placeholder="Your Email">
-        <textarea placeholder="Your Message"></textarea>
-        <button class="btn">Send Message</button>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <div class="content-footer">
-      <h2>Mahmoud <span>Ebrahim</span></h2>
+    <div class="meta">
+      <span>Flutter developer — El-Mahalla El-Kubra, Egypt</span>
+      <span>+20 109 022 3081</span>
     </div>
   </footer>
-
-  <script src="js/script.js"></script>
+</main>
 </body>
-
 </html>
