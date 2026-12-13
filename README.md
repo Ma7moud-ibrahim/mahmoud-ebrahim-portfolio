@@ -1,21 +1,30 @@
 # Portfolio
 
-Personal portfolio site for Mahmoud Abo Shousha, Flutter developer.
+My portfolio site: a single static page, no build step, no framework.
 
-Static HTML, CSS and JavaScript. No build step, no framework, no dependencies beyond Google Fonts.
+https://ma7moud-ibrahim.github.io/mahmoud-ebrahim-portfolio/
+
+## What is on the page
+
+- Hero with the headline, a short summary, and links to GitHub, the résumé, and the phone number.
+- A screenshot rail of Bookly across the top.
+- Work: seven projects, with real app screenshots for Bookly and Store App.
+- Stack: the languages, frameworks and tools I work with.
+- About: education and certifications.
+- Footer with email, GitHub, Codeforces, the résumé and the phone number.
 
 ## Structure
 
 ```
-.
-├── index.html
-├── css/style.css
-├── js/script.js
-├── icon/artificialintelligence2.ico
-└── image/myPhotoProfile.png
+index.html        the page
+css/style.css     all styles, one file
+fonts/            local Inter and Space Grotesk, latin subset
+assets/           app screenshots used on the page
 ```
 
-## Run locally
+Fonts and screenshots are local, so the page has no external requests apart from the links.
+
+## Preview locally
 
 Open `index.html` in a browser, or serve the folder:
 
@@ -23,20 +32,8 @@ Open `index.html` in a browser, or serve the folder:
 python3 -m http.server 8000
 ```
 
-Then visit http://localhost:8000
+Then go to http://localhost:8000.
 
-## Deploy on GitHub Pages
+## Deploy
 
-1. Push to `main`.
-2. Settings, Pages, Source: Deploy from a branch, branch `main`, folder `/ (root)`.
-3. The site goes live at https://ma7moud-ibrahim.github.io/mahmoud-ebrahim-portfolio/
-
-## Editing
-
-- Copy lives in `index.html`, one section per block with a comment-free, readable structure.
-- Colours, spacing and type scale are CSS custom properties at the top of `css/style.css`.
-- Adding a project means copying one `<article class="project">` block and changing the title, text, chips and link.
-
-## Contact
-
-mahmoud.ibrahim.20k@gmail.com
+GitHub Pages serves the `portfolio-refresh` branch, root folder. Push to that branch and Pages rebuilds the site.
